@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DVSL · The League Herald</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cur"><svg viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="#B22222" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="11" y1="2" x2="11" y2="6" stroke="#B22222" stroke-width="1.5"/><line x1="11" y1="16" x2="11" y2="20" stroke="#B22222" stroke-width="1.5"/><line x1="2" y1="11" x2="6" y2="11" stroke="#B22222" stroke-width="1.5"/><line x1="16" y1="11" x2="20" y2="11" stroke="#B22222" stroke-width="1.5"/><circle cx="11" cy="11" r="1.5" fill="#B22222"/></svg></div>
+<div id="cur-dot"></div>
+
+<!-- MASTHEAD -->
+<header class="masthead">
+  <div class="mast-top">
+    <span class="mast-meta" id="mast-date">EST. 1976</span>
+    <div class="mast-live" id="mast-live"><span class="live-dot"></span> GAME IN PROGRESS</div>
+    <span class="mast-meta">DVSL OFFICIAL RECORD</span>
+  </div>
+  <div class="mast-brand">
+    <div class="mast-title" onclick="location.href='index.html'" style="cursor:none">The League Herald</div>
+    <div class="mast-sub"><span>Delaware Valley Synagogue League · Men's Slow Pitch · 2026 Season</span></div>
+  </div>
+  <nav style="display:flex;align-items:center;justify-content:center;border-top:1px solid rgba(15,13,10,.15)">
+    <nav class="main-nav" id="main-nav"></nav>
+    <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<div class="mob-menu" id="mob-menu"></div>
+
+<!-- WIRE TICKER -->
+<div class="wire-bar" aria-hidden="true">
+  <div class="wire-lbl">▶ WIRE</div>
+  <div class="wire-track" id="wire-track"></div>
+</div>
+
+<!-- FRONT PAGE -->
+<div class="page-wrap">
+<main class="front-grid">
+
+  <!-- ═══ LEFT COLUMN ═══ -->
+  <div class="col-l">
+
+    <!-- Next Game -->
+    <div class="next-box reveal" id="next-box">
+      <div class="next-box-head"><span>▶ NEXT GAME</span><span id="ng-wk">—</span></div>
+      <div class="next-box-body">
+        <div class="ng-teams">
+          <div class="ng-team"><div class="ng-short" id="ng-away">—</div><div class="ng-name" id="ng-aname">—</div></div>
+          <div class="ng-sep">VS</div>
+          <div class="ng-team"><div class="ng-short" id="ng-home">—</div><div class="ng-name" id="ng-hname">—</div></div>
+        </div>
+        <div class="countdown">
+          <div class="cd-unit"><div class="cd-num" id="cd-D">--</div><div class="cd-lbl">DAYS</div></div>
+          <div class="cd-col">:</div>
+          <div class="cd-unit"><div class="cd-num" id="cd-H">--</div><div class="cd-lbl">HRS</div></div>
+          <div class="cd-col">:</div>
+          <div class="cd-unit"><div class="cd-num" id="cd-M">--</div><div class="cd-lbl">MIN</div></div>
+          <div class="cd-col">:</div>
+          <div class="cd-unit"><div class="cd-num" id="cd-S">--</div><div class="cd-lbl">SEC</div></div>
+        </div>
+        <div class="ng-meta">
+          <div class="ng-cell"><div class="ng-lbl">Date</div><div class="ng-val" id="ng-date">—</div></div>
+          <div class="ng-cell"><div class="ng-lbl">Time</div><div class="ng-val" id="ng-time">—</div></div>
+          <div class="ng-cell" style="grid-column:1/-1"><div class="ng-lbl">Field</div><div class="ng-val" id="ng-field" style="font-size:12px;letter-spacing:.02em">—</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Weather -->
+    <div class="wx-box reveal d1">
+      <div class="wx-icon" id="wx-icon">⛅</div>
+      <div>
+        <div class="wx-temp" id="wx-temp">—</div>
+        <div class="wx-desc" id="wx-desc">FETCHING FORECAST...</div>
+      </div>
+    </div>
+
+    <!-- Signup -->
+    <div class="signup-box reveal d2">
+      <div class="signup-head">✉ GAME DAY ALERTS</div>
+      <div class="signup-body">
+        <div class="su-lbl">Email</div>
+        <input class="su-input" type="email" id="su-email" placeholder="you@example.com">
+        <div class="su-lbl">Phone (optional)</div>
+        <input class="su-input" type="tel" id="su-phone" placeholder="(215) 555-0100">
+        <button class="su-btn" onclick="doSignup()">SUBSCRIBE FREE</button>
+        <div class="su-ok" id="su-ok">> CONFIRMED. SEE YOU GAME NIGHT.</div>
+      </div>
+    </div>
+
+    <!-- Promo -->
+    <div class="promo reveal d3">
+      <div class="promo-title">Gregg Downer<br>Basketball Camp</div>
+      <div class="promo-sub">Overnight &amp; Day Sessions · Summer 2026<br>Berkshire Trails &amp; Westtown School</div>
+    </div>
+
+    <!-- History mini -->
+    <div style="margin-top:18px" class="reveal">
+      <div class="kicker">Champions</div>
+      <div id="hist-mini"></div>
+      <a href="history.html" style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);cursor:none;display:inline-block;margin-top:8px">FULL HISTORY →</a>
+    </div>
+
+  </div><!-- /col-l -->
+  <div class="col-rule"></div>
+
+  <!-- ═══ MIDDLE COLUMN ═══ -->
+  <div class="col-m">
+
+    <div class="reveal">
+      <div class="rule-triple"><span></span><span></span><span></span></div>
+      <div class="kicker" style="margin-top:6px">Season Recap · Week 7</div>
+      <h1 class="hed-xl"><em>DiNunzio's</em> Walk-Off<br>Sends Shir Ami to 9–5</h1>
+      <div class="dek" style="margin-top:8px">Pete DiNunzio's bases-loaded single in extras ended an epic Sunnybrook thriller, pushing Shir Ami to first place in the East with a five-game winning streak.</div>
+      <div class="byline"><span>BY THE LEAGUE HERALD DESK</span><span>ELKINS PARK · MAY 29, 2026</span></div>
+    </div>
+    <div class="body-text reveal d1">
+      <p>Bobby Marchetti had given BOB the lead with his ninth home run of the young season — a no-doubt shot that cleared left-center by ten feet in the seventh inning. Carlos Rivera worked a single, stole second on the very next pitch, and Tony DeLuca drew a walk to bring up DiNunzio with the bases loaded.</p>
+      <p>The count ran full before DiNunzio put the first good pitch he saw on a sharp line into right field. Rivera never broke stride. Neither did the Shir Ami faithful.</p>
+    </div>
+
+    <hr class="rule">
+
+    <!-- Score cards -->
+    <div class="kicker reveal" style="margin-bottom:10px">Latest Scores — Click to Flip</div>
+    <div id="home-scores" class="reveal d1"></div>
+    <a href="scores.html" style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);cursor:none;display:inline-block;margin:6px 0 20px">FULL SCHEDULE →</a>
+
+    <hr class="rule">
+
+    <!-- Standings -->
+    <div class="kicker reveal" style="margin-bottom:10px">2026 Standings — Click Team</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px" class="reveal d1">
+      <div>
+        <div class="div-head"><span>EAST</span><small>W · L · PCT</small></div>
+        <div id="std-east"></div>
+      </div>
+      <div>
+        <div class="div-head"><span>WEST</span><small>W · L · PCT</small></div>
+        <div id="std-west"></div>
+      </div>
+    </div>
+
+    <hr class="rule">
+
+    <!-- Second story -->
+    <div class="reveal">
+      <div class="kicker">Week 6 · Horsham</div>
+      <h2 class="hed-lg">Weinberg 4-for-4, Two Homers;<br>Goldstein's Rout BSMC 15–3</h2>
+      <div class="byline"><span>LEAGUE DESK</span><span>CARPENTER PARK · MAY 22</span></div>
+    </div>
+    <div class="body-text reveal d1">
+      <p>Josh Weinberg's two-homer night at Carpenter Park stands as the dominant offensive performance of the 2026 campaign. His first blast came in the first inning with two on. By the third, Goldstein's led 9–0. Mike Goldstein added three hits including a two-run double in the fifth.</p>
+    </div>
+
+    <hr class="rule">
+
+    <div class="kicker reveal">Live Wire</div>
+    <div class="wire-feed reveal d1" id="wire-feed" aria-live="polite"></div>
+
+  </div><!-- /col-m -->
+  <div class="col-rule"></div>
+
+  <!-- ═══ RIGHT COLUMN ═══ -->
+  <div class="col-r">
+
+    <!-- Spotlight -->
+    <div class="spot-box reveal">
+      <div class="spot-head">★ PLAYER SPOTLIGHT</div>
+      <div class="spot-body" id="spotlight"></div>
+    </div>
+
+    <!-- Leaderboards -->
+    <div class="reveal d1">
+      <div class="kicker" style="margin-bottom:8px">Batting Avg</div>
+      <div id="ldr-avg"></div>
+    </div>
+    <hr class="rule">
+    <div class="reveal d2">
+      <div class="kicker" style="margin-bottom:8px">Home Runs</div>
+      <div id="ldr-hr"></div>
+    </div>
+    <hr class="rule">
+    <div class="reveal d3">
+      <div class="kicker" style="margin-bottom:8px">RBI</div>
+      <div id="ldr-rbi"></div>
+    </div>
+
+    <hr class="rule">
+
+    <!-- Register CTA -->
+    <div style="border:2px solid var(--red);padding:16px;text-align:center" class="reveal">
+      <div style="font-family:'Oswald',sans-serif;font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--red);margin-bottom:8px">2026 SEASON</div>
+      <div style="font-family:'Playfair Display',serif;font-weight:900;font-size:18px;font-style:italic;margin-bottom:12px">Register Your Team</div>
+      <a href="https://imleagues.com" target="_blank" rel="noopener"
+         style="display:block;background:var(--ink);color:var(--paper);font-family:'Oswald',sans-serif;font-size:13px;font-weight:700;letter-spacing:.1em;padding:10px;text-transform:uppercase;cursor:none;transition:background .15s"
+         onmouseenter="this.style.background='#B22222'" onmouseleave="this.style.background='var(--ink)'">
+        REGISTER ON IMLEAGUES ↗
+      </a>
+    </div>
+
+    <hr class="rule">
+
+    <!-- Rules link -->
+    <div style="text-align:center" class="reveal">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);margin-bottom:8px">Official League Rules</div>
+      <a href="fields.html" style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);cursor:none">FIELD GROUND RULES →</a>
+    </div>
+
+  </div><!-- /col-r -->
+
+</main>
+</div>
+
+<footer class="site-footer" id="site-footer"></footer>
+
+<!-- MODAL -->
+<div class="modal-bg" id="modal-bg" onclick="closeModal(event)">
+  <div class="modal-sheet">
+    <div class="modal-bar"><span class="modal-bar-title" id="modal-title"></span><button class="modal-bar-close" onclick="_closeModal()">✕ CLOSE</button></div>
+    <div class="modal-inner" id="modal-body"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+(async () => {
+  await loadData();
+  initChrome();
+
+  // Next Game
+  const ng = D.nextGame;
+  const at = byShort(ng.away), ht = byShort(ng.home);
+  $('ng-away').textContent = ng.away;  $('ng-away').style.color = at?.color||'#fff';
+  $('ng-aname').textContent = at?.name||'';
+  $('ng-home').textContent = ng.home;  $('ng-home').style.color = ht?.color||'#fff';
+  $('ng-hname').textContent = ht?.name||'';
+  $('ng-date').textContent  = ng.date; $('ng-time').textContent = ng.time;
+  $('ng-field').textContent = ng.field + ' · ' + ng.addr;
+  $('ng-wk').textContent    = 'WK ' + ng.week;
+  startCountdown();
+  loadWeather();
+
+  // Score cards (4 recent + next 2)
+  const ni = D.schedule.findIndex(g => !g.done);
+  const show = D.schedule.slice(Math.max(0, ni - 4), ni + 2);
+  $('home-scores').innerHTML = show.map(g => scoreCard(g, D.schedule.indexOf(g) === ni)).join('');
+
+  // Standings
+  ['east','west'].forEach(div => {
+    const ts = [...D.teams].filter(t=>t.div.toLowerCase()===div).sort((a,b)=>b.pct-a.pct);
+    $('std-'+div).innerHTML = ts.map((t,i) => `
+      <div class="s-row${i===0?' lead':''}" onclick="showTeam('${t.id}')">
+        <span class="s-rk">${i+1}</span>
+        <span class="s-nm" style="${i===0?'color:'+t.color:''}">${t.name}</span>
+        <span class="s-w">${t.w}</span><span class="s-l">${t.l}</span>
+        <span class="s-pct">${avg(t.pct)}</span>
+        <span class="s-stk ${t.streak[0]==='W'?'stk-w':'stk-l'}">${t.streak}</span>
+      </div>`).join('');
+  });
+
+  // Leaderboards
+  [['ldr-avg','avg',p=>avg(p.avg)],['ldr-hr','hr',p=>p.hr],['ldr-rbi','rbi',p=>p.rbi]]
+    .forEach(([id,key,fmt]) => {
+      const sorted = [...D.players].sort((a,b)=>b[key]-a[key]).slice(0,5);
+      $(id).innerHTML = sorted.map((p,i) => {
+        const t=team(p.team), c=t?.color||'#333';
+        return `<div class="ldr" onclick="showPlayer('${p.id}')">
+          <span class="ldr-rk">${['①','②','③','④','⑤'][i]}</span>
+          <div class="av" style="border-color:${c};color:${c}">${ini(p.name)}</div>
+          <div class="ldr-info"><div class="ldr-name">${p.name}</div><div class="ldr-team">${t?.name||''}</div></div>
+          <span class="ldr-val" style="${i===0?'color:'+c:''}">${fmt(p)}</span>
+        </div>`;
+      }).join('');
+    });
+
+  // Spotlight — best OPS
+  const star = [...D.players].sort((a,b)=>b.ops-a.ops)[0];
+  const st=team(star.team), sc=st?.color||'#B22222';
+  $('spotlight').innerHTML = `
+    <div class="spot-av" style="border-color:${sc};color:${sc}">${ini(star.name)}</div>
+    <div class="spot-name">${star.name}</div>
+    <div class="spot-pos">#${star.num} · ${star.pos} · ${st?.name||''}</div>
+    ${radarSVG(star)}
+    <div class="spot-stats">
+      <div class="spot-stat"><div class="spot-sv">${avg(star.avg)}</div><div class="spot-sl">AVG</div></div>
+      <div class="spot-stat"><div class="spot-sv">${star.hr}</div><div class="spot-sl">HR</div></div>
+      <div class="spot-stat"><div class="spot-sv">${star.rbi}</div><div class="spot-sl">RBI</div></div>
+    </div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--grey);text-align:center;margin-top:5px">OPS ${avg(star.ops)}</div>
+    <button onclick="showPlayer('${star.id}')"
+      style="display:block;width:100%;margin-top:10px;font-family:'Oswald',sans-serif;font-size:12px;font-weight:700;letter-spacing:.1em;background:var(--ink);color:var(--paper);padding:8px;cursor:none;transition:background .15s"
+      onmouseenter="this.style.background='${sc}'" onmouseleave="this.style.background='var(--ink)'">FULL PROFILE →</button>`;
+
+  // History mini
+  $('hist-mini').innerHTML = D.history.slice(0,6).map(h => {
+    const t=D.teams.find(tm=>tm.id===h.tid), c=t?.color||'var(--ink)';
+    return `<div class="ht-row">
+      <span class="ht-yr">${h.yr}</span>
+      <span class="ht-chmp" style="color:${c}">🏆 ${h.champ}</span>
+      <span class="ht-rec">${h.rec}</span>
+    </div>`;
+  }).join('');
+
+  setTimeout(runWireFeed, 800);
+  setTimeout(initReveal, 80);
+})();
+</script>
+</body>
+</html>

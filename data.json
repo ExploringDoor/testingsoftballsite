@@ -1,0 +1,221 @@
+{
+  "league": {
+    "name": "Delaware Valley Synagogue League",
+    "short": "DVSL",
+    "tagline": "Men's Slow Pitch Softball",
+    "season": "2026",
+    "founded": "1976",
+    "email": "DVSLCommissioner@gmail.com",
+    "rulesUrl": "https://s3.amazonaws.com/file.imleagues/Images/Schools/Uploaded/202503/202538222742.pdf",
+    "registerUrl": "https://imleagues.com"
+  },
+
+  "nextGame": {
+    "away": "GOLD",
+    "home": "TBIR",
+    "date": "Jun 5, 2026",
+    "time": "7:00 PM",
+    "field": "Mondauk 4",
+    "addr": "1451 Dillon Rd, Ambler PA",
+    "lat": 40.1523,
+    "lon": -75.2265,
+    "week": 8
+  },
+
+  "teams": [
+    { "id": "gold", "name": "Goldstein's",     "short": "GOLD", "div": "East", "color": "#D97706", "w": 9, "l": 6,  "pct": 0.600, "gb": "—", "streak": "W3", "rs": 142, "ra": 118 },
+    { "id": "sa",   "name": "Shir Ami",        "short": "SA",   "div": "East", "color": "#059669", "w": 9, "l": 5,  "pct": 0.643, "gb": "—", "streak": "W5", "rs": 158, "ra": 102 },
+    { "id": "ki",   "name": "Keneseth Israel", "short": "KI",   "div": "East", "color": "#2563EB", "w": 8, "l": 7,  "pct": 0.533, "gb": 2,   "streak": "L1", "rs": 131, "ra": 124 },
+    { "id": "tsmc", "name": "Temple Sinai MC", "short": "TSMC", "div": "East", "color": "#7C3AED", "w": 5, "l": 10, "pct": 0.333, "gb": 4,   "streak": "W1", "rs": 105, "ra": 149 },
+    { "id": "bob",  "name": "Beth Or Blue",    "short": "BOB",  "div": "West", "color": "#DC2626", "w": 7, "l": 8,  "pct": 0.467, "gb": 2,   "streak": "W2", "rs": 121, "ra": 130 },
+    { "id": "tbir", "name": "TBI Royals",      "short": "TBIR", "div": "West", "color": "#9333EA", "w": 6, "l": 9,  "pct": 0.400, "gb": 3,   "streak": "L2", "rs": 118, "ra": 141 },
+    { "id": "aj",   "name": "Adath Jeshurun",  "short": "AJ",   "div": "West", "color": "#EA580C", "w": 5, "l": 9,  "pct": 0.357, "gb": 4,   "streak": "L1", "rs": 109, "ra": 138 },
+    { "id": "bsmc", "name": "Beth Sholom MC",  "short": "BSMC", "div": "West", "color": "#DB2777", "w": 4, "l": 11, "pct": 0.267, "gb": 5,   "streak": "L3", "rs": 98,  "ra": 158 }
+  ],
+
+  "schedule": [
+    { "wk": 5, "date": "May 15", "day": "MON", "time": "7:00 PM", "field": "Schaefer Park",  "addr": "484 Gravel Hill Rd, Southampton PA", "away": "SA",   "home": "KI",   "as": 11, "hs": 6,  "done": true  },
+    { "wk": 5, "date": "May 15", "day": "MON", "time": "8:15 PM", "field": "Mondauk 5",      "addr": "1451 Dillon Rd, Ambler PA",          "away": "TSMC", "home": "BOB",  "as": 4,  "hs": 9,  "done": true  },
+    { "wk": 6, "date": "May 22", "day": "MON", "time": "7:00 PM", "field": "Mondauk 4",      "addr": "1451 Dillon Rd, Ambler PA",          "away": "AJ",   "home": "TBIR", "as": 4,  "hs": 7,  "done": true  },
+    { "wk": 6, "date": "May 22", "day": "MON", "time": "8:15 PM", "field": "Carpenter Park", "addr": "1000 Horsham Field, Horsham PA",     "away": "GOLD", "home": "BSMC", "as": 15, "hs": 3,  "done": true  },
+    { "wk": 7, "date": "May 29", "day": "THU", "time": "7:30 PM", "field": "Sunnybrook",     "addr": "Church Rd, Elkins Park PA",          "away": "BOB",  "home": "SA",   "as": 9,  "hs": 10, "done": true  },
+    { "wk": 7, "date": "May 29", "day": "THU", "time": "8:45 PM", "field": "Lukens Field 2", "addr": "540 Dresher Rd, Horsham PA",         "away": "KI",   "home": "AJ",   "as": 8,  "hs": 5,  "done": true  },
+    { "wk": 8, "date": "Jun 5",  "day": "MON", "time": "7:00 PM", "field": "Mondauk 4",      "addr": "1451 Dillon Rd, Ambler PA",          "away": "GOLD", "home": "TBIR", "as": null,"hs": null,"done": false },
+    { "wk": 8, "date": "Jun 5",  "day": "MON", "time": "8:15 PM", "field": "Carpenter Park", "addr": "1000 Horsham Field, Horsham PA",     "away": "SA",   "home": "AJ",   "as": null,"hs": null,"done": false },
+    { "wk": 9, "date": "Jun 12", "day": "MON", "time": "7:00 PM", "field": "Lukens Field 2", "addr": "540 Dresher Rd, Horsham PA",         "away": "KI",   "home": "BSMC", "as": null,"hs": null,"done": false },
+    { "wk": 9, "date": "Jun 12", "day": "MON", "time": "8:15 PM", "field": "Plymouth Field", "addr": "810 Germantown Pike, Plymouth Mtg PA","away": "BOB", "home": "TSMC", "as": null,"hs": null,"done": false }
+  ],
+
+  "players": [
+    { "id":"p01","name":"Mike Goldstein", "num":4,  "team":"gold","pos":"SS","avg":0.512,"hr":8, "rbi":24,"h":41,"ab":80, "r":18,"bb":12,"slg":0.725,"ops":1.237,
+      "log":[{"opp":"vs KI","ab":3,"h":2,"hr":1,"rbi":2,"r":1,"res":"W"},{"opp":"vs BOB","ab":4,"h":3,"hr":0,"rbi":1,"r":2,"res":"W"},{"opp":"vs SA","ab":4,"h":2,"hr":1,"rbi":3,"r":1,"res":"W"}]},
+    { "id":"p02","name":"David Levy",     "num":7,  "team":"gold","pos":"1B","avg":0.488,"hr":5, "rbi":18,"h":39,"ab":80, "r":14,"bb":9, "slg":0.650,"ops":1.138,
+      "log":[{"opp":"vs KI","ab":4,"h":2,"hr":0,"rbi":1,"r":1,"res":"W"},{"opp":"@ BSMC","ab":4,"h":3,"hr":1,"rbi":2,"r":2,"res":"W"}]},
+    { "id":"p03","name":"Aaron Rosen",    "num":12, "team":"gold","pos":"CF","avg":0.420,"hr":3, "rbi":14,"h":33,"ab":79, "r":12,"bb":7, "slg":0.570,"ops":0.990,
+      "log":[{"opp":"@ BSMC","ab":4,"h":2,"hr":1,"rbi":2,"r":2,"res":"W"}]},
+    { "id":"p04","name":"Josh Weinberg",  "num":22, "team":"gold","pos":"RF","avg":0.390,"hr":6, "rbi":20,"h":31,"ab":79, "r":16,"bb":5, "slg":0.620,"ops":1.010,
+      "log":[{"opp":"@ BSMC","ab":4,"h":4,"hr":2,"rbi":5,"r":3,"res":"W"}]},
+    { "id":"p05","name":"Ethan Katz",     "num":3,  "team":"gold","pos":"P", "avg":0.355,"hr":2, "rbi":11,"h":28,"ab":79, "r":9, "bb":8, "slg":0.480,"ops":0.835,
+      "log":[{"opp":"vs KI","ab":3,"h":1,"hr":0,"rbi":0,"r":0,"res":"W"}]},
+    { "id":"p06","name":"Carlos Rivera",  "num":34, "team":"sa",  "pos":"3B","avg":0.504,"hr":11,"rbi":34,"h":57,"ab":113,"r":28,"bb":15,"slg":0.823,"ops":1.327,
+      "log":[{"opp":"vs BOB","ab":4,"h":3,"hr":2,"rbi":5,"r":3,"res":"W"},{"opp":"@ GOLD","ab":4,"h":3,"hr":2,"rbi":4,"r":2,"res":"L"},{"opp":"vs AJ","ab":4,"h":3,"hr":1,"rbi":3,"r":3,"res":"W"}]},
+    { "id":"p07","name":"Tony DeLuca",    "num":21, "team":"sa",  "pos":"LF","avg":0.461,"hr":9, "rbi":29,"h":52,"ab":113,"r":22,"bb":11,"slg":0.761,"ops":1.222,
+      "log":[{"opp":"vs BOB","ab":4,"h":2,"hr":1,"rbi":3,"r":2,"res":"W"}]},
+    { "id":"p08","name":"Ray Kowalski",   "num":11, "team":"sa",  "pos":"2B","avg":0.438,"hr":7, "rbi":27,"h":49,"ab":112,"r":19,"bb":9, "slg":0.696,"ops":1.134,
+      "log":[{"opp":"vs BOB","ab":3,"h":2,"hr":0,"rbi":2,"r":1,"res":"W"}]},
+    { "id":"p09","name":"Pete DiNunzio",  "num":47, "team":"sa",  "pos":"1B","avg":0.415,"hr":5, "rbi":22,"h":47,"ab":113,"r":15,"bb":8, "slg":0.637,"ops":1.052,
+      "log":[{"opp":"vs BOB","ab":4,"h":2,"hr":1,"rbi":2,"r":2,"res":"W"},{"opp":"vs AJ","ab":4,"h":3,"hr":1,"rbi":3,"r":2,"res":"W"}]},
+    { "id":"p10","name":"Sam Greenberg",  "num":8,  "team":"sa",  "pos":"C", "avg":0.380,"hr":4, "rbi":17,"h":43,"ab":113,"r":12,"bb":10,"slg":0.584,"ops":0.964,
+      "log":[{"opp":"vs AJ","ab":4,"h":2,"hr":0,"rbi":2,"r":1,"res":"W"}]},
+    { "id":"p11","name":"Brian Kim",      "num":5,  "team":"ki",  "pos":"SS","avg":0.470,"hr":6, "rbi":21,"h":47,"ab":100,"r":20,"bb":8, "slg":0.680,"ops":1.150,
+      "log":[{"opp":"@ GOLD","ab":4,"h":2,"hr":1,"rbi":2,"r":1,"res":"L"},{"opp":"vs TBIR","ab":4,"h":3,"hr":1,"rbi":2,"r":2,"res":"W"}]},
+    { "id":"p12","name":"Danny Ito",      "num":18, "team":"ki",  "pos":"RF","avg":0.440,"hr":4, "rbi":18,"h":44,"ab":100,"r":16,"bb":6, "slg":0.620,"ops":1.060,
+      "log":[{"opp":"vs TBIR","ab":3,"h":2,"hr":0,"rbi":2,"r":1,"res":"W"}]},
+    { "id":"p13","name":"Kevin Park",     "num":9,  "team":"ki",  "pos":"CF","avg":0.400,"hr":7, "rbi":24,"h":40,"ab":100,"r":21,"bb":12,"slg":0.700,"ops":1.100,
+      "log":[{"opp":"vs TBIR","ab":4,"h":2,"hr":2,"rbi":3,"r":3,"res":"W"}]},
+    { "id":"p14","name":"Bobby Marchetti","num":2,  "team":"bob", "pos":"P", "avg":0.455,"hr":9, "rbi":28,"h":45,"ab":99, "r":22,"bb":7, "slg":0.737,"ops":1.192,
+      "log":[{"opp":"vs TBIR","ab":4,"h":3,"hr":1,"rbi":3,"r":2,"res":"W"},{"opp":"@ SA","ab":3,"h":1,"hr":0,"rbi":0,"r":0,"res":"L"}]},
+    { "id":"p15","name":"Orlando Fuentes","num":15, "team":"bob", "pos":"3B","avg":0.410,"hr":5, "rbi":19,"h":41,"ab":100,"r":14,"bb":9, "slg":0.620,"ops":1.030,
+      "log":[{"opp":"vs TBIR","ab":4,"h":2,"hr":0,"rbi":2,"r":1,"res":"W"}]},
+    { "id":"p16","name":"Tom Birnbaum",   "num":33, "team":"tbir","pos":"1B","avg":0.388,"hr":8, "rbi":23,"h":38,"ab":98, "r":18,"bb":6, "slg":0.633,"ops":1.021,
+      "log":[{"opp":"vs AJ","ab":4,"h":2,"hr":2,"rbi":3,"r":3,"res":"W"}]},
+    { "id":"p17","name":"Mark Birnbaum",  "num":41, "team":"tbir","pos":"SS","avg":0.355,"hr":4, "rbi":14,"h":35,"ab":99, "r":11,"bb":5, "slg":0.525,"ops":0.880,
+      "log":[{"opp":"vs AJ","ab":4,"h":2,"hr":1,"rbi":2,"r":1,"res":"W"}]},
+    { "id":"p18","name":"Al Jacobs",      "num":6,  "team":"aj",  "pos":"CF","avg":0.360,"hr":4, "rbi":15,"h":36,"ab":100,"r":13,"bb":10,"slg":0.540,"ops":0.900,
+      "log":[{"opp":"vs BSMC","ab":4,"h":2,"hr":1,"rbi":2,"r":2,"res":"W"}]},
+    { "id":"p19","name":"Joe Friedman",   "num":23, "team":"aj",  "pos":"RF","avg":0.345,"hr":3, "rbi":13,"h":34,"ab":99, "r":10,"bb":7, "slg":0.505,"ops":0.850,
+      "log":[{"opp":"@ TBIR","ab":4,"h":2,"hr":1,"rbi":2,"r":1,"res":"L"}]},
+    { "id":"p20","name":"Mark Chen",      "num":44, "team":"tsmc","pos":"SS","avg":0.375,"hr":3, "rbi":14,"h":37,"ab":99, "r":11,"bb":7, "slg":0.525,"ops":0.900,
+      "log":[{"opp":"vs BSMC","ab":4,"h":2,"hr":0,"rbi":1,"r":1,"res":"W"}]},
+    { "id":"p21","name":"Steven Tran",    "num":17, "team":"tsmc","pos":"LF","avg":0.340,"hr":2, "rbi":10,"h":33,"ab":97, "r":9, "bb":6, "slg":0.490,"ops":0.830,
+      "log":[{"opp":"vs BSMC","ab":4,"h":2,"hr":1,"rbi":2,"r":1,"res":"W"}]},
+    { "id":"p22","name":"Frank Rosario",  "num":27, "team":"bsmc","pos":"RF","avg":0.355,"hr":2, "rbi":12,"h":35,"ab":99, "r":9, "bb":5, "slg":0.465,"ops":0.820,
+      "log":[{"opp":"@ TSMC","ab":4,"h":2,"hr":0,"rbi":2,"r":1,"res":"L"}]},
+    { "id":"p23","name":"Danny Schwartz", "num":14, "team":"bsmc","pos":"2B","avg":0.320,"hr":1, "rbi":9, "h":31,"ab":97, "r":7, "bb":4, "slg":0.410,"ops":0.730,
+      "log":[{"opp":"@ TSMC","ab":3,"h":1,"hr":0,"rbi":1,"r":1,"res":"L"}]}
+  ],
+
+  "recaps": [
+    {
+      "date":"May 29","wk":7,"away":"BOB","home":"SA","as":9,"hs":10,
+      "field":"Sunnybrook · Elkins Park",
+      "headline":"DiNunzio Walk-Off Single Sends Shir Ami Past BOB in Extra-Inning Thriller",
+      "body":"In one of the most dramatic finishes of the 2026 season, Pete DiNunzio singled sharply into right on a 2–0 count with the bases loaded, sending Shir Ami past Beth Or Blue 10–9. Bobby Marchetti had given BOB the lead with his ninth home run — a no-doubt shot in the seventh. Carlos Rivera worked a single, stole second, and DeLuca drew a walk to bring up DiNunzio. Rivera never broke stride on the winning run.",
+      "stars":["Pete DiNunzio — 3-5, 2 RBI, walk-off single","Carlos Rivera — 3-4, HR, 3 RBI","Bobby Marchetti — 2-4, HR, 2 RBI (BOB)"]
+    },
+    {
+      "date":"May 29","wk":7,"away":"KI","home":"AJ","as":8,"hs":5,
+      "field":"Lukens Field 2 · Horsham",
+      "headline":"Park's Fifth-Inning Blast Seals KI Road Win",
+      "body":"Kevin Park crushed a three-run homer to dead center in the top of the fifth to put KI ahead 6–4 for good. Brian Kim started the rally with a double off the left-field wall. AJ's Al Jacobs launched a solo shot in the sixth to cut it, but KI retired the next seven in order to close it out.",
+      "stars":["Kevin Park — 3-4, HR, 3 RBI","Brian Kim — 2-4, 2B, 2 RBI","Al Jacobs — 2-4, HR (AJ)"]
+    },
+    {
+      "date":"May 22","wk":6,"away":"GOLD","home":"BSMC","as":15,"hs":3,
+      "field":"Carpenter Park · Horsham",
+      "headline":"Weinberg Goes 4-for-4 With Two Homers in Rout",
+      "body":"Josh Weinberg put on a night for the ages: 4-for-4, two home runs, five RBI as Goldstein's dismantled BSMC 15–3. The first blast came in the first inning with two on. Mike Goldstein added three hits including a two-run double in the fifth.",
+      "stars":["Josh Weinberg — 4-4, 2 HR, 5 RBI","Mike Goldstein — 3-4, 2B, 2 RBI","Aaron Rosen — 2-3, 3B, 1 RBI"]
+    },
+    {
+      "date":"May 22","wk":6,"away":"AJ","home":"TBIR","as":4,"hs":7,
+      "field":"Mondauk 4 · Ambler",
+      "headline":"Tom Birnbaum Carries TBIR With Two Home Runs",
+      "body":"Tom Birnbaum launched two home runs — a solo shot in the second and a two-run laser in the fifth — to carry TBI Royals past Adath Jeshurun 7–4. Joe Friedman briefly tied it at 3–3 with a two-run blast in the third, but TBIR answered with four unanswered runs.",
+      "stars":["Tom Birnbaum — 3-4, 2 HR, 3 RBI","Mark Birnbaum — 2-4, R","Joe Friedman — 2-4, HR, 2 RBI (AJ)"]
+    }
+  ],
+
+  "history": [
+    {"yr":2024,"champ":"Shir Ami",    "runner":"Keneseth Israel","rec":"9-6", "mvp":"Carlos Rivera",  "tid":"sa"  },
+    {"yr":2023,"champ":"Goldstein's", "runner":"Beth Or Blue",   "rec":"11-4","mvp":"Mike Goldstein", "tid":"gold"},
+    {"yr":2022,"champ":"Keneseth Israel","runner":"Shir Ami",    "rec":"10-5","mvp":"Brian Kim",      "tid":"ki"  },
+    {"yr":2021,"champ":"Beth Or Blue","runner":"Temple Sinai",   "rec":"9-6", "mvp":"B. Marchetti",   "tid":"bob" },
+    {"yr":2020,"champ":"Shir Ami",    "runner":"Adath Jeshurun", "rec":"8-4", "mvp":"Tony DeLuca",    "tid":"sa"  },
+    {"yr":2019,"champ":"Beth Am",     "runner":"Shir Ami",       "rec":"12-3","mvp":"D. Schwartz",    "tid":null  },
+    {"yr":2018,"champ":"Shir Ami",    "runner":"Goldstein's",    "rec":"10-5","mvp":"Ray Kowalski",   "tid":"sa"  },
+    {"yr":2017,"champ":"Shir Ami",    "runner":"Keneseth Israel","rec":"11-4","mvp":"Pete DiNunzio",  "tid":"sa"  },
+    {"yr":2016,"champ":"Keneseth Israel","runner":"TBI Royals",  "rec":"9-6", "mvp":"Kevin Park",     "tid":"ki"  },
+    {"yr":2015,"champ":"Goldstein's", "runner":"Beth Or Blue",   "rec":"10-5","mvp":"Josh Weinberg",  "tid":"gold"},
+    {"yr":2014,"champ":"TBI Royals",  "runner":"Shir Ami",       "rec":"8-7", "mvp":"Tom Birnbaum",   "tid":"tbir"},
+    {"yr":2013,"champ":"Beth Or Blue","runner":"Keneseth Israel","rec":"11-4","mvp":"O. Fuentes",     "tid":"bob" },
+    {"yr":2012,"champ":"Shir Ami",    "runner":"Goldstein's",    "rec":"10-5","mvp":"Ray Kowalski",   "tid":"sa"  },
+    {"yr":2011,"champ":"Keneseth Israel","runner":"Adath Jeshurun","rec":"9-6","mvp":"Brian Kim",     "tid":"ki"  },
+    {"yr":2010,"champ":"Goldstein's", "runner":"Shir Ami",       "rec":"10-5","mvp":"David Levy",     "tid":"gold"}
+  ],
+
+  "fields": [
+    {
+      "id":"F1","name":"Mondauk 4","addr":"1452 Dillon Road, Ambler, PA 19034","lat":40.1523,"lon":-75.2265,
+      "rules":[
+        {"type":"hr",   "text":"Ball over outfield fence in fair territory — HOME RUN."},
+        {"type":"dead", "text":"Ball entering maintenance shed — DEAD BALL, two bases awarded."},
+        {"type":"warn", "text":"Ball lodged under fence — batter gets two bases from pitch."},
+        {"type":"live", "text":"Ball hitting light pole in fair territory — LIVE, play on."}
+      ]
+    },
+    {
+      "id":"F2","name":"Mondauk 5","addr":"1452 Dillon Road, Ambler, PA 19034","lat":40.1523,"lon":-75.2265,
+      "rules":[
+        {"type":"hr",   "text":"Outfield fence marks home run territory in all directions."},
+        {"type":"dead", "text":"Ball entering storage area behind right field — two bases from throw."},
+        {"type":"warn", "text":"Tree branches overhanging right-center — treated in-play."},
+        {"type":"live", "text":"Ball lodged in ivy/brush along fence — GROUND RULE DOUBLE."}
+      ]
+    },
+    {
+      "id":"F3","name":"Schaefer Park","addr":"444 Gravel Hill Road, Southampton, PA 18966","lat":40.1793,"lon":-75.0032,
+      "rules":[
+        {"type":"live", "text":"Ball deflecting off scoreboard in fair territory — LIVE."},
+        {"type":"dead", "text":"Ball beyond outfield road — dead ball, two bases from pitch."},
+        {"type":"warn", "text":"Gravel warning track begins 15 ft from fence."},
+        {"type":"hr",   "text":"Portable fence stakes in-play; deflection off stake is live."}
+      ]
+    },
+    {
+      "id":"F4","name":"Carpenter Park","addr":"1000 Horsham Field, Horsham, PA 19044","lat":40.1704,"lon":-75.1196,
+      "rules":[
+        {"type":"hr",   "text":"300 ft all directions. Clear fence in fair territory — HOME RUN."},
+        {"type":"dead", "text":"Overthrow beyond parking lot wall — one base beyond last touched."},
+        {"type":"warn", "text":"Sprinkler heads in outfield — fixed obstacles, deflection is live."},
+        {"type":"live", "text":"Batter's eye screen in CF is in play; rebound is live."}
+      ]
+    },
+    {
+      "id":"F5","name":"Lukens Field 2","addr":"540 Dresher Road, Horsham, PA 19044","lat":40.1750,"lon":-75.1300,
+      "rules":[
+        {"type":"live", "text":"Ball striking flagpole in fair territory — LIVE, play on."},
+        {"type":"dead", "text":"Ball entering creek beyond LF fence — HR if clears fence, else 2B."},
+        {"type":"warn", "text":"Standing water on infield — ump may call ground rule double."},
+        {"type":"hr",   "text":"Portable mound anchored — pitcher must stay behind rubber."}
+      ]
+    },
+    {
+      "id":"F6","name":"Plymouth Field","addr":"810 Germantown Pike, Plymouth Meeting, PA 19462","lat":40.1055,"lon":-75.2800,
+      "rules":[
+        {"type":"hr",   "text":"LF fence is 265 ft — HOME RUN if clears cleanly."},
+        {"type":"dead", "text":"Overthrow rolling under RF gap — two bases from throw."},
+        {"type":"warn", "text":"Terrain slopes in right-center; unusual bounces are live."},
+        {"type":"live", "text":"Adjacent field: ball enters = dead. 2B on hit, 1B on overthrow."}
+      ]
+    },
+    {
+      "id":"F7","name":"Ogontz Field","addr":"2040 High School Road, Elkins Park, PA 19027","lat":40.0760,"lon":-75.1320,
+      "rules":[
+        {"type":"dead", "text":"Ball striking school building beyond CF — GROUND RULE DOUBLE."},
+        {"type":"dead", "text":"Ball entering gymnasium entrance — dead, two bases from pitch."},
+        {"type":"warn", "text":"Oak trees in RF: caught after deflection = OUT. Dropped = LIVE."},
+        {"type":"live", "text":"Cinder track: ball on track in fair territory is live."}
+      ]
+    },
+    {
+      "id":"F8","name":"Sunnybrook","addr":"2532 Long Meadow Road, Lansdale, PA 19446","lat":40.2415,"lon":-75.2837,
+      "rules":[
+        {"type":"live", "text":"Ball deflecting off pavilion roof — live. Settled on roof = 2B."},
+        {"type":"dead", "text":"Ball entering creek in LF — 2B if on fly, 1B if on bounce."},
+        {"type":"warn", "text":"Western sun affects RF in early evening — standard sun rule applies."},
+        {"type":"hr",   "text":"ALCOHOL PROHIBITED on premises. Violation may result in forfeit."}
+      ]
+    }
+  ]
+}
